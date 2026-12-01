@@ -2,51 +2,51 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Two Halves of a Map</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
 <style>
-:root{--red:#d6254a;--red2:#ff4d6d;--ink:#3a0f1a;--bg:#fff7f8;--card:#fff;--pink:#ffe3e9;--line:#f3c9d2;--mute:#8a5560;--paper:#fff0f3;--sh:0 8px 30px rgba(214,37,74,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--red:#8e1b20;--red2:#b83a30;--ink:#3b2514;--bg:#e8d3a2;--card:#f5e7c4;--pink:#ead6a4;--line:#b5935a;--mute:#7a5a36;--paper:#f9edd0;--sh:0 6px 22px rgba(70,40,10,.32);--tex:.18;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 :root:not([data-theme="light"]){color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#ffeef1;--bg:#1d0b10;--card:#2a1118;--pink:#3a1822;--line:#5a2a36;--mute:#d9a3ae;--paper:#33171f;--sh:0 8px 30px rgba(0,0,0,.4)}}
-:root[data-theme="dark"]{--ink:#ffeef1;--bg:#1d0b10;--card:#2a1118;--pink:#3a1822;--line:#5a2a36;--mute:#d9a3ae;--paper:#33171f;--sh:0 8px 30px rgba(0,0,0,.4)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#f0dfb5;--bg:#1c1209;--card:#2b1d10;--pink:#3a2916;--line:#74542b;--mute:#c4a475;--paper:#35261a;--red:#c0392f;--red2:#e0584a;--sh:0 6px 22px rgba(0,0,0,.55);--tex:.08}}
+:root[data-theme="dark"]{--ink:#f0dfb5;--bg:#1c1209;--card:#2b1d10;--pink:#3a2916;--line:#74542b;--mute:#c4a475;--paper:#35261a;--red:#c0392f;--red2:#e0584a;--sh:0 6px 22px rgba(0,0,0,.55);--tex:.08}
 *{box-sizing:border-box}html,body{margin:0}
-body{background:radial-gradient(circle at 15% 0,var(--pink),transparent 45%),var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;min-height:100%}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0;line-height:1.15}
+body{background:radial-gradient(ellipse at center,transparent 45%,rgba(90,55,15,.38)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .22 0 0 0 0 .08 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),var(--bg);background-blend-mode:normal;color:var(--ink);font:18px/1.5 "IM Fell English",Georgia,serif;min-height:100%}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;margin:0;line-height:1.2;letter-spacing:.02em}
 .wrap{max-width:1100px;margin:auto;padding:18px}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
-.brand{font-family:Fraunces,Georgia,serif;font-weight:800;color:var(--red);font-size:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh);padding:20px;animation:rise .5s both}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;border-bottom:2px double var(--line);padding-bottom:8px}
+.brand{font-family:Cinzel,Georgia,serif;font-weight:800;color:var(--red);font-size:20px;letter-spacing:.08em}
+.card{background:var(--card);border:3px double var(--line);border-radius:6px;box-shadow:var(--sh),inset 0 0 40px rgba(140,95,35,.16);padding:20px;animation:rise .5s both}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}}
-.btn{border:0;border-radius:999px;padding:12px 22px;font:600 15px Inter,sans-serif;cursor:pointer;background:linear-gradient(135deg,var(--red2),var(--red));color:#fff;box-shadow:0 6px 18px rgba(214,37,74,.35);transition:.2s}
-.btn:hover{transform:translateY(-2px)}.btn.ghost{background:var(--pink);color:var(--red);box-shadow:none}.btn.sm{padding:7px 14px;font-size:13px}
-input,select{width:100%;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 16px Inter,sans-serif}
+.btn{border:1px solid rgba(0,0,0,.35);border-radius:999px;padding:11px 24px;font:600 14px Cinzel,Georgia,serif;letter-spacing:.06em;cursor:pointer;background:radial-gradient(circle at 35% 30%,var(--red2),var(--red) 70%);color:#fbeed0;box-shadow:0 4px 10px rgba(60,20,10,.4),inset 0 1px 2px rgba(255,255,255,.25);transition:.2s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--red);border:1.5px solid var(--red);box-shadow:none}.btn.sm{padding:6px 14px;font-size:12px}
+input,select{width:100%;padding:11px 13px;border-radius:4px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font:18px "IM Fell English",Georgia,serif;box-shadow:inset 0 1px 4px rgba(90,55,15,.2)}
 input:focus{outline:2px solid var(--red2);border-color:transparent}
 .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;padding:30px 0}
-.hero h1{font-size:clamp(34px,6vw,60px);font-weight:800}.hero h1 em{color:var(--red);font-style:normal}
+.hero h1{font-size:clamp(30px,5.4vw,54px);font-weight:800}.hero h1 em{color:var(--red);font-style:italic;font-family:"IM Fell English",Georgia,serif}
 .mute{color:var(--mute)}.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:14px}
-.chip{display:inline-block;padding:4px 12px;border-radius:99px;background:var(--pink);color:var(--red);font:600 13px Inter}
-.code{font:800 44px Fraunces,serif;letter-spacing:.2em;color:var(--red)}
+.chip{display:inline-block;padding:3px 12px;border-radius:3px;background:var(--pink);color:var(--red);border:1px solid var(--line);font:600 12px Cinzel,Georgia,serif;letter-spacing:.04em}
+.code{font:800 44px Cinzel,serif;letter-spacing:.2em;color:var(--red)}
 .maps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
-.mp{border:2px solid var(--line);border-radius:16px;padding:12px;cursor:pointer;text-align:left;background:var(--bg);color:var(--ink);font:inherit;transition:.2s}
-.mp.on{border-color:var(--red);background:var(--pink);transform:scale(1.03)}.mp b{display:block}
+.mp{border:2px solid var(--line);border-radius:4px;padding:12px;cursor:pointer;text-align:left;background:var(--paper);color:var(--ink);font:inherit;transition:.2s}
+.mp.on{border-color:var(--red);background:var(--pink);transform:scale(1.03);box-shadow:0 0 0 2px var(--red) inset}.mp b{display:block;font-family:Cinzel,serif}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
-.tabs{display:flex;gap:6px;background:var(--pink);padding:5px;border-radius:99px;width:fit-content;margin:12px 0}
-.tabs button{border:0;background:none;color:var(--red);padding:8px 18px;border-radius:99px;font:600 14px Inter;cursor:pointer}.tabs .on{background:var(--red);color:#fff}
+.tabs{display:flex;gap:6px;background:var(--pink);border:1px solid var(--line);padding:5px;border-radius:4px;width:fit-content;margin:12px 0}
+.tabs button{border:0;background:none;color:var(--red);padding:7px 18px;border-radius:3px;font:600 13px Cinzel,serif;letter-spacing:.05em;cursor:pointer}.tabs .on{background:var(--red);color:#fbeed0}
 .cols{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
-.map{width:100%;height:auto;border-radius:18px;display:block}
+.map{width:100%;height:auto;border-radius:4px;display:block;border:2px solid var(--line);box-shadow:inset 0 0 30px rgba(120,80,30,.35)}
 .loc{cursor:pointer}.loc circle{transition:.2s}.loc:hover circle{r:3.4}
-.lbl{font:600 3px Inter,sans-serif;fill:var(--ink)}
-.thread{fill:none;stroke:var(--red);stroke-width:1.1;stroke-linecap:round;transition:stroke-dasharray 2s ease-in-out;filter:drop-shadow(0 0 1.2px var(--red2)) drop-shadow(0 0 3px var(--red2))}
+.lbl{font:600 3px "IM Fell English",Georgia,serif;font-style:italic;fill:var(--ink)}
+.thread{fill:none;stroke:var(--red);stroke-width:1.1;stroke-linecap:round;transition:stroke-dasharray 2s ease-in-out;filter:drop-shadow(0 0 .8px var(--red2))}
 .pulse{animation:pl 1.6s infinite;transform-box:fill-box;transform-origin:center}@keyframes pl{50%{transform:scale(1.7);opacity:.35}}
-.clue{background:var(--pink);border-radius:16px;padding:14px;margin:10px 0;border-left:5px solid var(--red)}
+.clue{background:var(--pink);border-radius:3px;padding:14px;margin:10px 0;border-left:5px solid var(--red);box-shadow:inset 0 0 14px rgba(120,80,30,.18)}
 .feed{height:230px;overflow:auto;display:flex;flex-direction:column;gap:8px;padding:6px 2px}
-.msg{max-width:85%;padding:8px 12px;border-radius:14px;background:var(--pink);font-size:14px}.msg.me{align-self:flex-end;background:var(--red);color:#fff}.msg small{display:block;opacity:.7;font-size:11px}
+.msg{max-width:85%;padding:8px 12px;border-radius:4px;background:var(--pink);border:1px solid var(--line);font-size:16px}.msg.me{align-self:flex-end;background:var(--red);color:#fbeed0;border-color:transparent}.msg small{display:block;opacity:.7;font-size:12px;font-style:italic}
 .msg.clue{border:1.5px dashed var(--red)}
-.row{display:flex;gap:8px}.dots{display:flex;gap:6px}.dot{width:12px;height:12px;border-radius:50%;background:var(--line)}.dot.on{background:var(--red);box-shadow:0 0 8px var(--red2)}
-.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;z-index:9;box-shadow:var(--sh);max-width:90vw}
+.row{display:flex;gap:8px}.dots{display:flex;gap:6px}.dot{width:12px;height:12px;border-radius:50%;background:transparent;border:1.5px solid var(--line)}.dot.on{background:var(--red);border-color:var(--red);box-shadow:0 0 6px var(--red2)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:4px;z-index:9;box-shadow:var(--sh);max-width:90vw}
 .err{color:var(--red);font-weight:600;min-height:22px}.shake{animation:sh .4s}@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
-.timer{font:800 20px Fraunces,serif;color:var(--red)}.timer.low{animation:pl 1s infinite}
-.win{text-align:center}.win h1{font-size:clamp(32px,6vw,56px);color:var(--red)}
-.heart{position:fixed;top:-20px;font-size:22px;animation:fall 4s linear forwards;pointer-events:none}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.timer{font:800 20px Cinzel,serif;color:var(--red)}.timer.low{animation:pl 1s infinite}
+.win{text-align:center}.win h1{font-size:clamp(30px,6vw,52px);color:var(--red)}
+.heart{position:fixed;top:-20px;font-size:22px;color:var(--red);animation:fall 4s linear forwards;pointer-events:none}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
 @media(max-width:800px){.hero,.cols{grid-template-columns:1fr}.maps{grid-template-columns:1fr}}
 </style></head><body><div class="wrap" id="app"></div><div id="fx"></div>
 <script>
@@ -133,8 +133,8 @@ function mapSVG(o){const m=MAPS[o.map],pts=[];m.puz.forEach(p=>pts.push(m.locs[p
   s+=piece("A",sides.includes("A"))+piece("B",sides.includes("B"));
   s+=`<g clip-path="url(#c${o.key})" opacity=".9">`;
   for(let i=10;i<100;i+=10)s+=`<path d="M${i} 0V100M0 ${i}H100" stroke="var(--line)" stroke-width=".15"/>`;
-  if(sides.includes("A"))s+=`<path d="M0 34Q20 40 26 30T44 44V50Q30 56 20 72T0 70Z" fill="var(--pink)" opacity=".7"/>`;
-  if(sides.includes("B"))s+=`<path d="M100 30Q82 34 74 46T56 54V60Q70 70 80 78T100 80Z" fill="var(--pink)" opacity=".7"/>`;
+  if(sides.includes("A"))s+=`<path d="M0 34Q20 40 26 30T44 44V50Q30 56 20 72T0 70Z" fill="var(--line)" opacity=".3"/>`;
+  if(sides.includes("B"))s+=`<path d="M100 30Q82 34 74 46T56 54V60Q70 70 80 78T100 80Z" fill="var(--line)" opacity=".3"/>`;
   s+=`<g clip-path="url(#c${o.key})"><path d="${d}" fill="none" stroke="var(--red2)" stroke-width="2.2" opacity=".25" style="stroke-dasharray:${f} 2" pathLength="1"/><path class="thread" pathLength="1" d="${d}" data-key="${o.key}" data-f="${f}" style="stroke-dasharray:${prev} 2;opacity:${f||prev?1:0}"/></g></g>`;
   Object.entries(m.locs).forEach(([id,l])=>{if(!sides.includes(l[3])||(o.only&&l[3]!==o.only))return;
     const pi=m.puz.findIndex(p=>p.a===id||p.b===id),ok=ds.has(pi),isCur=pi===cur;
@@ -143,9 +143,9 @@ function mapSVG(o){const m=MAPS[o.map],pts=[];m.puz.forEach(p=>pts.push(m.locs[p
   return s+"</svg>"}
 // ---------- VIEWS
 const nav=()=>`<div class="nav"><span class="brand">✦ Two Halves</span><span>${code?`<button class="btn ghost sm" data-act="leave">Leave room</button>`:`<button class="btn ghost sm" data-act="lobby">Play</button>`}</span></div>`;
-const heroThread=`<svg viewBox="0 0 300 220" style="width:100%"><rect width="300" height="220" rx="24" fill="var(--pink)"/><path d="M150 0L146 20L154 40L146 60L154 80L146 100L154 120L146 140L154 160L146 180L154 200L150 220" stroke="var(--red)" stroke-dasharray="3 3" fill="none" opacity=".4"/><path class="thread" pathLength="1" style="stroke-dasharray:1 2;animation:dr 4s ease-in-out infinite alternate;stroke-width:2.5" d="M40 170Q70 60 120 110T190 70T262 40"/><circle cx="40" cy="170" r="7" fill="var(--card)" stroke="var(--red)" stroke-width="3"/><circle cx="262" cy="40" r="9" fill="var(--red)"/><text x="75" y="205" font-size="14" fill="var(--mute)">your half</text><text x="195" y="205" font-size="14" fill="var(--mute)">their half</text></svg><style>@keyframes dr{from{stroke-dasharray:0 2}to{stroke-dasharray:1 2}}</style>`;
+const heroThread=`<svg viewBox="0 0 300 220" style="width:100%;border:2px solid var(--line);border-radius:4px"><rect width="300" height="220" fill="var(--pink)"/><path d="M150 0L146 20L154 40L146 60L154 80L146 100L154 120L146 140L154 160L146 180L154 200L150 220" stroke="var(--red)" stroke-dasharray="3 3" fill="none" opacity=".4"/><path class="thread" pathLength="1" style="stroke-dasharray:1 2;animation:dr 4s ease-in-out infinite alternate;stroke-width:2.5" d="M40 170Q70 60 120 110T190 70T262 40"/><circle cx="40" cy="170" r="7" fill="var(--card)" stroke="var(--red)" stroke-width="3"/><circle cx="262" cy="40" r="9" fill="var(--red)"/><text x="75" y="205" font-size="14" font-style="italic" fill="var(--mute)">your half</text><text x="195" y="205" font-size="14" font-style="italic" fill="var(--mute)">their half</text></svg><style>@keyframes dr{from{stroke-dasharray:0 2}to{stroke-dasharray:1 2}}</style>`;
 function landing(){return nav()+`<div class="hero"><div><span class="chip">Red String Theory · a two-player mystery</span><h1 style="margin:14px 0">Two strangers. Two halves of a map. <em>One red thread.</em></h1><p class="mute">Each of you holds only half of a treasure map and a different set of clues. Join the same room, talk, share what you see, and let the thread reveal the place you were meant to meet.</p><p><button class="btn" data-act="lobby">Begin the mystery</button></p></div><div class="card">${heroThread}</div></div>
-<div class="grid3"><div class="card"><h3>1 · Meet</h3><p class="mute">One of you creates a room and shares its 5-letter code. The other joins from any device.</p></div><div class="card"><h3>2 · Share</h3><p class="mute">Your clues are private. Describe them, post them, and slide your map piece into the shared table.</p></div><div class="card"><h3>3 · Reveal</h3><p class="mute">Every solved puzzle pulls the glowing thread further, until it ties both halves to the meeting point.</p></div></div>`}
+<div class="grid3"><div class="card"><h3>I · Meet</h3><p class="mute">One of you creates a room and shares its 5-letter code. The other joins from any device.</p></div><div class="card"><h3>II · Share</h3><p class="mute">Your clues are private. Describe them, post them, and slide your map piece into the shared table.</p></div><div class="card"><h3>III · Reveal</h3><p class="mute">Every solved puzzle pulls the red thread further, until it ties both halves to the meeting point.</p></div></div>`}
 function lobby(){const mp=Object.entries(MAPS).map(([id,m])=>`<button class="mp ${st.pick===id?"on":""}" data-act="pick" data-id="${id}"><b>${m.name}</b><span class="mute">${m.level} · ${m.puz.length} puzzles · ${m.mins} min</span></button>`).join("");
 return nav()+`<div class="cols"><div class="card"><h2>Create a room</h2><p class="mute">You will be Player 1 and hold the left half.</p><input id="name" placeholder="Your name" maxlength="20" value="${esc(st.d.name||"")}"><div class="maps">${mp}</div><button class="btn" data-act="create" ${st.busy?"disabled":""}>Create room</button></div>
 <div class="card"><h2>Join a room</h2><p class="mute">Enter the code your partner shared. You will be Player 2 and hold the right half.</p><input id="jcode" placeholder="ROOM CODE" maxlength="5" style="text-transform:uppercase;letter-spacing:.3em;font-weight:700" value="${esc(st.d.jcode||"")}" data-enter="join"><p><button class="btn" data-act="join" ${st.busy?"disabled":""}>Join room</button></p></div></div><p class="err">${esc(st.err)}</p>${db?"":`<p class="mute">Note: live rooms need the Claude database. It isn’t available in this view.</p>`}`}
@@ -183,7 +183,7 @@ function render(){const a=document.activeElement,id=a&&a.id,pos=a&&a.selectionSt
   if(id){const e=document.getElementById(id);if(e){e.focus();try{e.setSelectionRange(pos,pos)}catch(x){}}}
   const fd=$("#feed");if(fd)fd.scrollTop=fd.scrollHeight;
   requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll("path.thread[data-f]").forEach(p=>{p.style.strokeDasharray=p.dataset.f+" 2"})))}
-function confetti(){if(confetti.on)return;confetti.on=1;for(let i=0;i<30;i++){const h=document.createElement("div");h.className="heart";h.textContent=["❤","🌸","✦"][i%3];h.style.left=Math.random()*100+"vw";h.style.animationDelay=Math.random()*2+"s";$("#fx").appendChild(h)}setTimeout(()=>{$("#fx").innerHTML="";confetti.on=0},7000)}
+function confetti(){if(confetti.on)return;confetti.on=1;for(let i=0;i<30;i++){const h=document.createElement("div");h.className="heart";h.textContent=["❦","⚜","✦"][i%3];h.style.left=Math.random()*100+"vw";h.style.animationDelay=Math.random()*2+"s";$("#fx").appendChild(h)}setTimeout(()=>{$("#fx").innerHTML="";confetti.on=0},7000)}
 // ---------- EVENTS
 document.addEventListener("click",e=>{const t=e.target.closest("[data-act]");if(!t)return;const a=t.dataset.act,id=t.dataset.id;
   if(a==="lobby"){st.view="lobby";st.err="";if(meta)st.view="room";render()}
@@ -197,14 +197,7 @@ document.addEventListener("click",e=>{const t=e.target.closest("[data-act]");if(
 document.addEventListener("input",e=>{const i=e.target.id;if(i==="name"||i==="jcode"||i==="ans"||i==="chat")st.d[i]=e.target.value});
 document.addEventListener("keydown",e=>{if(e.key!=="Enter")return;const a=e.target.dataset&&e.target.dataset.enter;if(a==="submit")submit();else if(a==="join")joinRoom();else if(a==="send")document.querySelector('[data-act=send]').click()});
 setInterval(()=>{if(!meta||!meta.p2||st.view!=="room")return;const t=$("#timer");if(t){t.textContent="⏱ "+fmt(remaining());t.classList.toggle("low",remaining()<60000)}if(lost()&&!lostShown){lostShown=true;render()}},1000);
-// ---------- LOCAL BACKEND (used only when opened from the Node server, outside Claude)
-function localDb(){const nm=p=>p.split("/").pop(),snap=(id,d)=>({id,exists:d!==undefined,data:()=>d,metadata:{}});
- const call=(op,path,data)=>fetch("/api/"+op,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({path,data})}).then(r=>{if(!r.ok)throw new Error("Server error");return r.json()});
- const watch=(type,path,cb,err)=>{const es=new EventSource("/api/watch?type="+type+"&path="+encodeURIComponent(path));es.onmessage=e=>cb(JSON.parse(e.data));es.onerror=()=>err&&err({message:"Connection to server lost"});return()=>es.close()};
- const doc=path=>({id:nm(path),path,get:()=>call("get",path).then(r=>snap(nm(path),r.data)),set:d=>call("set",path,d),update:d=>call("update",path,d),onSnapshot:(n,e)=>watch("doc",path,m=>n(snap(nm(path),m.data)),e),collection:p=>col(path+"/"+p)});
- const col=path=>({doc:id=>doc(path+"/"+id),add:d=>call("set",path+"/"+Math.random().toString(36).slice(2,12),d),onSnapshot:(n,e)=>watch("col",path,m=>n({docs:m.docs.map(x=>snap(x.id,x.data))}),e)});
- return{doc,collection:col}}
 // ---------- BOOT
 render();
-(async()=>{try{try{db=await claude.use("db")}catch(x){}if(!db){try{if((await fetch("/api/ping")).ok)db=localDb()}catch(x){}}let rc="";try{rc=localStorage.getItem("tm_room")||""}catch(e){}if(db&&rc){st.d.name="";await joinRoom(rc)}else render()}catch(e){render()}})();
+(async()=>{try{try{db=await claude.use("db")}catch(x){}let rc="";try{rc=localStorage.getItem("tm_room")||""}catch(e){}if(db&&rc){st.d.name="";await joinRoom(rc)}else render()}catch(e){render()}})();
 </script></body></html>
